@@ -24,7 +24,7 @@ contract OwnerTest is Test {
 
     function testNonOwnerCannotChangeOwner() public {
         vm.prank(bob);
-        vm. expectRevert("Not the owner");
+        vm.expectRevert("Not the owner");
         ownerContract.changeOwner(alice);
     }
 }
